@@ -1,6 +1,6 @@
 # Build an ingredient search index
 
-**Cookbook indexing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3310) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#build-an-ingredient-search-index)
+**Cookbook indexing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3310)
 
 **Can we make lunch with chickpeas now?** A reader wants a fast recipe with the ingredient already in the kitchen. Matching the ingredient gives candidates. Preparation time narrows the choice.
 
